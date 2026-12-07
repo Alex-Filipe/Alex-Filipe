@@ -15,7 +15,7 @@
 ## 🧑‍💻 About me
 
 - 🎓 **Master's student in Computer Science** at **PPGCC/UFOP**, researching **Computer Vision** and **Knowledge Distillation** — making deep models smaller and faster without losing accuracy.
-- 🤖 Working with **Machine Learning**, **Deep Learning**, **RAG** and **LLM-based tools** (including **MCP** servers).
+- 🤖 Working with **Machine Learning**, **Deep Learning**, **RAG**, **AI agents** and **LLM-based tools** (including **MCP** servers).
 - ⚙️ Software Engineer with a strong **backend** background: APIs, integrations and maintainable systems with `Python`, `C#/.NET` and `Rust`.
 - 📍 Based in **Belo Horizonte, Brazil**.
 
@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/RAG-10B981?style=for-the-badge&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge&logoColor=white" alt="LLMs" />
+  <img src="https://img.shields.io/badge/AI_Agents-DB2777?style=for-the-badge&logoColor=white" alt="AI Agents" />
   <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logoColor=white" alt="MCP" />
 </p>
 
@@ -52,6 +53,7 @@
 
 - Knowledge distillation for efficient computer vision models
 - RAG pipelines with reliable, citable answers
+- AI agents that plan, use tools and act on real systems
 - Tools that connect LLMs to real systems (MCP)
 - Clean, maintainable backend architecture
 
