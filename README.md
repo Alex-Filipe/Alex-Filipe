@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=200&section=header&text=Alex%20Filipe&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20%26%20Computer%20Vision%20Researcher&descAlignY=60&descSize=18" alt="Header" />
+<img width="100%" src="./assets/header.svg" alt="Alex Filipe" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=900&lines=Computer+Vision+%2B+Knowledge+Distillation;Machine+Learning+%26+Deep+Learning;RAG+and+LLM-powered+applications;Backend+engineering+with+Python%2C+.NET+and+Rust" alt="Typing introduction" />
@@ -48,16 +48,6 @@
   <img src="https://skillicons.dev/icons?i=react,vue,ts,js,postgres,docker,azure,git&theme=dark" alt="Front-end and DevOps stack" />
 </p>
 
-## 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**scientific-paper-rag**](https://github.com/Alex-Filipe/scientific-paper-rag) | Backend-first RAG for querying scientific papers with traceable citations | Python · RAG · LLMs |
-| [**video-transcriber-mcp**](https://github.com/Alex-Filipe/video-transcriber-mcp) | MCP server for video transcription | Python · MCP |
-| [**voicerune**](https://github.com/Alex-Filipe/voicerune) | AI microphone noise cancellation — lightweight, local and cross-platform | Rust · Deep Learning |
-| [**FiscalBot**](https://github.com/Alex-Filipe/FiscalBot) | Invoice processing automation MVP | Python · FastAPI · UiPath |
-| [**carlauncher**](https://github.com/Alex-Filipe/carlauncher) | Android car launcher for multimedia head units *(in progress)* | Kotlin · Android |
-
 ## 🎯 Current focus
 
 - Knowledge distillation for efficient computer vision models
@@ -68,8 +58,8 @@
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alex-Filipe&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alex-Filipe&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
 <div align="center">
@@ -87,4 +77,4 @@
 
 Open to conversations about **computer vision, deep learning, RAG/LLM applications**, backend engineering and research collaborations.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A8A,100:0F172A&height=120&section=footer" alt="Footer" />
+<img width="100%" src="./assets/footer.svg" alt="" />

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0H1200V170C1000 215 800 140 600 170S200 215 0 170Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 0H1200V170C1000 215 800 140 600 170S200 215 0 170Z;
+              M0 0H1200V180C1000 140 800 210 600 175S200 140 0 180Z;
+              M0 0H1200V170C1000 215 800 140 600 170S200 215 0 170Z"/>
+  </path>
+  <text x="600" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Alex Filipe
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
+  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#DBEAFE">Software Engineer · AI and Computer Vision Researcher
+    <animate attributeName="opacity" from="0" to="1" dur="2s" fill="freeze"/></text>
+</svg>
