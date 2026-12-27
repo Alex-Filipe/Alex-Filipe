@@ -17,6 +17,7 @@
 - 🎓 **Master's student in Computer Science** at **PPGCC/UFOP**, researching **Computer Vision** and **Knowledge Distillation** — making deep models smaller and faster without losing accuracy.
 - 🤖 Working with **Machine Learning**, **Deep Learning**, **RAG**, **AI agents** and **LLM-based tools** (including **MCP** servers).
 - ⚙️ Software Engineer with a strong **backend** background: APIs, integrations and maintainable systems with `Python`, `C#/.NET` and `Rust`.
+- 🛡️ Getting into **cybersecurity (SOC)**: log triage in `Python` and an SSH brute-force investigation in my [SOC Triage Lab](https://github.com/Alex-Filipe/soc-triage-lab).
 - 📍 Based in **Belo Horizonte, Brazil**.
 
 ## 🔬 Research & AI
