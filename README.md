@@ -17,8 +17,8 @@
 - 🎓 **Master's student in Computer Science** at **PPGCC/UFOP**, researching **Computer Vision** and **Knowledge Distillation** — making deep models smaller and faster without losing accuracy.
 - 🤖 Working with **Machine Learning**, **Deep Learning**, **RAG**, **AI agents** and **LLM-based tools** (including **MCP** servers).
 - ⚙️ Software Engineer with a strong **backend** background: APIs, integrations and maintainable systems with `Python`, `C#/.NET` and `Rust`.
-- 🛡️ Getting into **cybersecurity (SOC)**: log triage in `Python` and an SSH brute-force investigation in my [SOC Triage Lab](https://github.com/Alex-Filipe/soc-triage-lab).
-- 📍 Based in **Belo Horizonte, Brazil**.
+- 🛡️ Getting into **cybersecurity (SOC)**: my [SOC Triage Lab](https://github.com/Alex-Filipe/soc-triage-lab) has simulated SSH brute-force and phishing investigations, triage scripts in `Python` and **Wazuh (SIEM)** rules that catch an intrusion the default ones missed.
+- 📍 Based in **Brazil**.
 
 ## 🔬 Research & AI
 
@@ -66,6 +66,12 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+**Security & Logs**
+<p>
+  <img src="https://img.shields.io/badge/Wazuh_(SIEM)-005571?style=for-the-badge&logoColor=white" alt="Wazuh (SIEM)" />
+  <img src="https://img.shields.io/badge/Elasticsearch-0B64DD?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+</p>
+
 ## 🎯 Current focus
 
 - Knowledge distillation for efficient computer vision models
@@ -73,6 +79,7 @@
 - AI agents that plan, use tools and act on real systems
 - Tools that connect LLMs to real systems (MCP)
 - Clean, maintainable backend architecture
+- Security alert triage and detection rules (SOC)
 
 ## 📊 GitHub activity
 
@@ -94,6 +101,6 @@
 
 ## 🤝 Let's connect
 
-Open to conversations about **computer vision, deep learning, RAG/LLM applications**, backend engineering and research collaborations.
+Open to conversations about **computer vision, deep learning, RAG/LLM applications**, backend engineering, **cybersecurity** and research collaborations.
 
 <img width="100%" src="./assets/footer.svg" alt="" />
