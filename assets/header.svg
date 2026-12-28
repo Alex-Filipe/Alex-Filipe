@@ -14,6 +14,6 @@
   </path>
   <text x="600" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Alex Filipe
     <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
-  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#DBEAFE">Software Engineer · AI and Computer Vision Researcher
+  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#DBEAFE">Software Engineer · AI Researcher
     <animate attributeName="opacity" from="0" to="1" dur="2s" fill="freeze"/></text>
 </svg>

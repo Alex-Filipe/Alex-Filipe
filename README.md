@@ -1,7 +1,7 @@
 <img width="100%" src="./assets/header.svg" alt="Alex Filipe" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=900&lines=Computer+Vision+%2B+Knowledge+Distillation;Machine+Learning+%26+Deep+Learning;RAG+and+LLM-powered+applications;Backend+engineering+with+Python%2C+.NET+and+Rust" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=900&lines=Machine+Learning+%26+Deep+Learning;RAG+and+LLM-powered+applications;Backend+engineering+with+Python%2C+.NET+and+Rust" alt="Typing introduction" />
 </div>
 
 <p align="center">
@@ -14,8 +14,8 @@
 
 ## 🧑‍💻 About me
 
-- 🎓 **Master's student in Computer Science** at **PPGCC/UFOP**, researching **Computer Vision** and **Knowledge Distillation** — making deep models smaller and faster without losing accuracy.
-- 🤖 Working with **Machine Learning**, **Deep Learning**, **RAG**, **AI agents** and **LLM-based tools** (including **MCP** servers).
+- 🎓 **Master's student in Computer Science** at **PPGCC/UFOP**, studying **Machine Learning** and **Deep Learning**: classic models such as KNN, model training, **Transformers** and computer vision.
+- 🤖 Building with **RAG**, **AI agents** and **LLM-based tools** (including **MCP** servers).
 - ⚙️ Software Engineer with a strong **backend** background: APIs, integrations and maintainable systems with `Python`, `C#/.NET` and `Rust`.
 - 🛡️ Getting into **cybersecurity (SOC)**: my [SOC Triage Lab](https://github.com/Alex-Filipe/soc-triage-lab) has simulated SSH brute-force and phishing investigations, triage scripts in `Python` and **Wazuh (SIEM)** rules that catch an intrusion the default ones missed.
 - 📍 Based in **Brazil**.
@@ -23,14 +23,15 @@
 ## 🔬 Research & AI
 
 <p>
-  <img src="https://img.shields.io/badge/Computer_Vision-0F172A?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="Computer Vision" />
-  <img src="https://img.shields.io/badge/Knowledge_Distillation-1E3A8A?style=for-the-badge&logoColor=white" alt="Knowledge Distillation" />
-  <img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Transformers-4F46E5?style=for-the-badge&logoColor=white" alt="Transformers" />
   <img src="https://img.shields.io/badge/RAG-10B981?style=for-the-badge&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge&logoColor=white" alt="LLMs" />
   <img src="https://img.shields.io/badge/AI_Agents-DB2777?style=for-the-badge&logoColor=white" alt="AI Agents" />
   <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Computer_Vision-0F172A?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/Knowledge_Distillation-1E3A8A?style=for-the-badge&logoColor=white" alt="Knowledge Distillation" />
 </p>
 
 ## 🛠️ Tech stack
@@ -74,7 +75,7 @@
 
 ## 🎯 Current focus
 
-- Knowledge distillation for efficient computer vision models
+- Training smaller and faster deep learning models
 - RAG pipelines with reliable, citable answers
 - AI agents that plan, use tools and act on real systems
 - Tools that connect LLMs to real systems (MCP)
@@ -101,6 +102,6 @@
 
 ## 🤝 Let's connect
 
-Open to conversations about **computer vision, deep learning, RAG/LLM applications**, backend engineering, **cybersecurity** and research collaborations.
+Open to conversations about **machine learning, deep learning, RAG/LLM applications**, backend engineering, **cybersecurity** and research collaborations.
 
 <img width="100%" src="./assets/footer.svg" alt="" />
